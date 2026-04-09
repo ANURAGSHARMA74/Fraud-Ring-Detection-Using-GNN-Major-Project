@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoShield | Analytics Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CryptoShield</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detect.html">Detect</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="network.html">Network</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button id="themeToggle" class="btn btn-secondary" style="border: none; font-size: 1.25rem;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="container" style="padding-top: 2rem;">
+            
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h1>System Analytics</h1>
+                    <p>Real-time machine learning detection metrics.</p>
+                </div>
+                <div class="badge badge-success">
+                    <i class="fa-solid fa-circle" style="font-size: 0.5rem; animation: pulseGlow 2s infinite;"></i> System Online
+                </div>
+            </div>
+
+            <!-- Stats/Counters Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 3rem;">
+                
+                <div class="glass-panel" style="text-align: center; border-bottom: 4px solid var(--primary-color);">
+                    <h3 style="color: var(--text-secondary); font-size: 1rem; font-weight: 500;">Total Transactions Analyzed</h3>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--text-primary); margin: 0.5rem 0;">
+                        <span class="counter" data-target="203769">0</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel" style="text-align: center; border-bottom: 4px solid var(--danger-red);">
+                    <h3 style="color: var(--text-secondary); font-size: 1rem; font-weight: 500;">Illicit Transactions Flagged</h3>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--danger-red); margin: 0.5rem 0;">
+                        <span class="counter" data-target="4545">0</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel" style="text-align: center; border-bottom: 4px solid var(--success-green);">
+                    <h3 style="color: var(--text-secondary); font-size: 1rem; font-weight: 500;">GAT Model Accuracy</h3>
+                    <div style="font-size: 2.5rem; font-weight: 800; color: var(--success-green); margin: 0.5rem 0;">
+                        <span class="counter" data-target="96.5">0</span>%
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Charts Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 1.5rem;">
+                
+                <!-- Doughnut Chart -->
+                <div class="glass-panel" style="display: flex; flex-direction: column;">
+                    <h3 style="margin-bottom: 1.5rem;">Distribution & Flow</h3>
+                    <div style="position: relative; height: 300px; width: 100%;">
+                        <canvas id="fraudPieChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Bar Chart -->
+                <div class="glass-panel" style="display: flex; flex-direction: column;">
+                    <h3 style="margin-bottom: 1.5rem;">Model Performance Comparison</h3>
+                    <div style="position: relative; height: 300px; width: 100%;">
+                        <canvas id="modelBarChart"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i> CryptoShield
+            </div>
+            <p>&copy; 2024 CryptoShield Project. For academic/placement demonstration.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

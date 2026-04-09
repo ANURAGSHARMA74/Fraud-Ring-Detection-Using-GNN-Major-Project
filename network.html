@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoShield | Network Visualizer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Vis.js -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body style="overflow: hidden;"> <!-- Prevent scrolling on network page -->
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CryptoShield</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detect.html">Detect</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="network.html" class="active">Network</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button id="themeToggle" class="btn btn-secondary" style="border: none; font-size: 1.25rem;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Fullscreen -->
+    <main class="main-content" style="padding-bottom: 0;">
+        
+        <!-- UI Overlay Panel -->
+        <div class="glass-panel" style="position: absolute; top: 100px; left: 2rem; z-index: 10; width: 300px; padding: 1.5rem;">
+            <h3 style="margin-bottom: 1rem;">Transaction Topology</h3>
+            <p style="font-size: 0.875rem; margin-bottom: 1rem;">Viewing random 2-hop neighborhood.</p>
+            
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                <div style="width: 15px; height: 15px; border-radius: 50%; background: var(--neon-blue);"></div>
+                <span style="font-size: 0.875rem;">Normal Entity</span>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem;">
+                <div style="width: 15px; height: 15px; border-radius: 50%; background: var(--danger-red);"></div>
+                <span style="font-size: 0.875rem;">Fraudulent Entity</span>
+            </div>
+
+            <p style="font-size: 0.75rem; color: var(--text-secondary);">
+                Tip: Scroll to zoom. Click and drag nodes to interact with physics engine. Hover over a node for details.
+            </p>
+        </div>
+
+        <!-- Vis.js Canvas Container -->
+        <div id="networkCanvas" style="width: 100vw; height: calc(100vh - var(--nav-height)); background: var(--bg-color); position: absolute; top: var(--nav-height); left: 0;"></div>
+        
+    </main>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

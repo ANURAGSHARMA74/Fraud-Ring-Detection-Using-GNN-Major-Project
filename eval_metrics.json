@@ -1,0 +1,20 @@
+{
+    "GCN": {
+        "Accuracy": 94.42,
+        "AUC-ROC": 0.9617,
+        "Precision": 0.6633,
+        "Recall": 0.8695
+    },
+    "GraphSAGE": {
+        "Accuracy": 96.88,
+        "AUC-ROC": 0.9764,
+        "Precision": 0.8227,
+        "Recall": 0.8673
+    },
+    "GAT": {
+        "Accuracy": 96.49,
+        "AUC-ROC": 0.9778,
+        "Precision": 0.7706,
+        "Recall": 0.9113
+    }
+}

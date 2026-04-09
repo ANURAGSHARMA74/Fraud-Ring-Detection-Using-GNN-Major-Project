@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoShield | Bitcoin Fraud Detection</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CryptoShield</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="detect.html">Detect</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="network.html">Network</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button id="themeToggle" class="btn btn-secondary" style="border: none; font-size: 1.25rem;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="container"
+            style="text-align: center; padding: 6rem 0; min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative;">
+
+            <div class="badge badge-success animate-fade-in-up" style="margin-bottom: 2rem;">
+                <i class="fa-solid fa-microchip"></i> Powered by Graph Neural Networks
+            </div>
+
+            <h1 class="animate-fade-in-up" style="animation-delay: 0.1s; max-width: 800px; margin-bottom: 1.5rem;">
+                Bitcoin Fraud Detection <br> using <span style="color: var(--primary-color);">Artificial
+                    Intelligence</span>
+            </h1>
+
+            <p class="animate-fade-in-up"
+                style="animation-delay: 0.2s; font-size: 1.25rem; max-width: 600px; margin-bottom: 3rem;">
+                Protecting the blockchain ecosystem by identifying illicit transactions in real-time through structural
+                graph analysis and Explainable AI.
+            </p>
+
+            <div class="animate-fade-in-up"
+                style="animation-delay: 0.3s; display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                <a href="detect.html" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1.125rem;">
+                    Try Detection <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="about.html" class="btn btn-secondary" style="padding: 1rem 2rem; font-size: 1.125rem;">
+                    Learn More
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="container" style="padding: 4rem 0;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2>Core Features</h2>
+                <p>Advanced security tools designed for modern financial forensics.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+
+                <!-- Feature 1 -->
+                <div class="glass-panel" style="text-align: left;">
+                    <div style="font-size: 2.5rem; color: var(--neon-blue); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3>Fraud Detection</h3>
+                    <p>Detect money laundering, ransomware payments, and illicit darknet activities instantly by
+                        analyzing transaction flow anomalies.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-panel" style="text-align: left;">
+                    <div style="font-size: 2.5rem; color: var(--success-green); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3>Graph Neural Networks</h3>
+                    <p>Utilizes state-of-the-art GCN, GraphSAGE, and GAT models to understand the complex structural
+                        topology of the Bitcoin network.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-panel" style="text-align: left;">
+                    <div style="font-size: 2.5rem; color: var(--warning-yellow); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Explainable AI</h3>
+                    <p>White-box model insights. Understand exactly *why* a transaction was flagged with human-readable
+                        reasoning and risk metrics.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="glass-panel" style="text-align: left;">
+                    <div style="font-size: 2.5rem; color: var(--danger-red); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Real-time Analysis</h3>
+                    <p>Interactive dashboard processing node and edge features instantly. Upload specific TX IDs to
+                        trace back illicit paths.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About section tease -->
+        <section class="container" style="padding: 6rem 0;">
+            <div class="glass-panel"
+                style="display: flex; flex-direction: column; gap: 2rem; align-items: center; text-align: center; padding: 4rem 2rem;">
+                <h2>The Blockchain Security Challenge</h2>
+                <p style="max-width: 800px; font-size: 1.1rem;">
+                    While blockchain provides transparency, identifying fraudulent entities hiding within millions of
+                    transactions is like finding a needle in a haystack. Traditional rule-based AML systems fail against
+                    sophisticated mixers. CryptoShield maps the global transaction graph to expose structural footprints
+                    of crime.
+                </p>
+                <a href="network.html" class="btn btn-secondary">
+                    <i class="fa-solid fa-project-diagram"></i> View Network Visualizer
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i> CryptoShield
+            </div>
+            <p>Advanced Bitcoin Fraud Detection.</p>
+            <div style="display: flex; gap: 1.5rem; font-size: 1.5rem;">
+                <a href="https://github.com/Abhay03112003" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abhay-patial-78b54b243/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p style="font-size: 0.875rem; margin-top: 2rem;">&copy; 2026 CryptoShield Project. For academic/placement
+                demonstration.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

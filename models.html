@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoShield | Model Comparison</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CryptoShield</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="detect.html">Detect</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="models.html" class="active">Models</a></li>
+                <li><a href="network.html">Network</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button id="themeToggle" class="btn btn-secondary" style="border: none; font-size: 1.25rem;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="container" style="padding-top: 2rem;">
+            
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h1>GNN Model Architecture Comparison</h1>
+                <p>Metrics derived from the Elliptic Bitcoin Dataset demonstrating baseline vs advanced Graph implementations.</p>
+            </div>
+
+            <!-- Table Section -->
+            <div class="glass-panel" style="margin-bottom: 3rem; overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Model Architecture</th>
+                            <th>Accuracy (%)</th>
+                            <th>AUC-ROC</th>
+                            <th>Precision (Fraud)</th>
+                            <th>Recall (Fraud)</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>GCN</strong> (Graph Convolutional)</td>
+                            <td>94.4</td>
+                            <td>0.96</td>
+                            <td>0.66</td>
+                            <td>0.87</td>
+                            <td>Standard message passing.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>GraphSAGE</strong></td>
+                            <td>96.9</td>
+                            <td>0.98</td>
+                            <td>0.82</td>
+                            <td>0.87</td>
+                            <td>Inductive learning, scales well.</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td><strong>GAT</strong> (Graph Attention)</td>
+                            <td>96.5</td>
+                            <td>0.98</td>
+                            <td>0.77</td>
+                            <td>0.91</td>
+                            <td>Self-attention captures important neighbors. Highest Recall.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Model Descriptions Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                
+                <div class="glass-panel">
+                    <h3><i class="fa-solid fa-circle-nodes" style="color: var(--neon-blue);"></i> GCN</h3>
+                    <p>Graph Convolutional Networks generalize traditional convolutions to graph-structured data. They learn node embeddings by aggregating feature information from a node's local neighborhood. Good baseline but lacks edge-specific weighting.</p>
+                </div>
+
+                <div class="glass-panel">
+                    <h3><i class="fa-solid fa-diagram-project" style="color: var(--success-green);"></i> GraphSAGE</h3>
+                    <p>Unlike standard GCNs which are transductive, GraphSAGE learns a function that generates embeddings by sampling and aggregating features from a node's local neighborhood. Highly efficient for large transaction graphs.</p>
+                </div>
+
+                <div class="glass-panel">
+                    <h3><i class="fa-solid fa-eye" style="color: var(--warning-yellow);"></i> GAT</h3>
+                    <p>Graph Attention Networks compute the hidden representations of each node by attending over its neighbors, essentially learning which neighbors are more important to focus on when predicting illicit behavior.</p>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i> CryptoShield
+            </div>
+            <p>&copy; 2024 CryptoShield Project. For academic/placement demonstration.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
